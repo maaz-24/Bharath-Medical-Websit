@@ -1,0 +1,152 @@
+/* Add this media query code at the end of your existing CSS */                      
+
+/* For tablets and small laptops */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .bg-text h1 {
+    font-size: 3rem;
+  }
+
+  .bg-text p {
+    font-size: 1.5rem;
+  }
+
+  #per {
+    font-size: 6rem;
+    padding-left: 50px;
+  }
+
+  .item, .item1, .item3 {
+    width: 180px;
+    height: 200px;
+  }
+
+  .item p {
+    font-size: 18px;
+  }
+
+  .info-card {
+    width: 250px;
+  }
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-item {
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+
+  .bg-text {
+    padding: 60px 20px 0;
+  }
+
+  .bg-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .bg-text p {
+    font-size: 1.2rem;
+  }
+
+  #per {
+    font-size: 4rem;
+    padding-left: 20px;
+  }
+
+  .all-category {
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+  }
+
+  .item, .item1, .item3 {
+    width: 90%;
+    height: auto;
+  }
+
+  .Shopbybrand {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .info-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .info-card {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  .about-section {
+    padding: 30px 20px;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+}
+
+/* Very small devices (phones < 480px) */
+@media (max-width: 480px) {
+  .bg-text h1 {
+    font-size: 2rem;
+  }
+
+  .bg-text p {
+    font-size: 1rem;
+  }
+
+  #per {
+    font-size: 3rem;
+  }
+
+  .item p {
+    font-size: 16px;
+  }
+
+  .Shopbycategory, .hh2 {
+    font-size: 18px;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .social-icons a {
+    padding: 8px 12px;
+  }
+}
+
+/* Optional: Smooth resizing and layout improvements */
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+
+
+pharmacy about page code and fill the details and contact menu and social media menu background colour also the about page look very attractive make me a code of this  

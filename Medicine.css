@@ -1,0 +1,256 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    list-style-type: none;
+
+}
+
+.navbar{
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    border: 1px solid black;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 35px;
+    z-index: 1000;
+}
+.navbar h1{
+    color: blueviolet;
+}
+
+.navbar li a{
+    font-family: "Bebas Neue", sans-serif;
+    /* color: white; */
+    color: black;
+    padding: 22px 22px;
+    text-decoration: none;
+    font-weight: 550;
+    font-size: 1.25rem;
+}
+
+.navbar ul{
+   display: flex;
+}
+
+.nav-item{
+    list-style: none;
+}
+
+input{
+    height: 30px;
+    width: 235px;
+    border-radius: 5px;
+
+}
+::placeholder{
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+.Container-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: white;
+    width: 100%;
+    min-height: 60vh;
+    margin-top: 80px;
+    padding: 25px 0;
+    /* border: 1px solid black; */
+    gap: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Medicine-cart{
+    width: 300px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 15px 20px;
+    box-shadow: 3px 5px 8px #00000090;
+    overflow: hidden;
+}
+
+.meds-img {
+    width: 95%;
+    height: 160px;
+    margin: 15px auto;
+}
+
+.meds-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+}
+
+.Medicine-cart h1{
+    font-size: large;
+    display: flex;
+}
+
+.price {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.price span {
+    text-decoration:line-through;
+    font-size: 16px;
+    font-weight: 400;
+    color: #00000090;
+}
+
+.btn-cont {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.btn-cont button {
+    width: 100%;
+    background: blueviolet;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.meds-img-3 img{
+    object-fit: contain;
+}
+.meds-img-4 img{
+    object-fit: contain;
+}
+
+
+/* Extra Large Devices (Desktops - 1200px and up) */
+@media (min-width: 1200px) {
+    .Container-1 {
+        flex-direction: row;
+        gap: 30px;
+    }
+}
+
+/* Large Devices (Laptops - 992px to 1199px)  */
+@media (max-width: 1199px) {
+    .navbar {
+        padding: 0 25px;
+    }
+    .Container-1 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .Medicine-cart {
+        width: 280px;
+    }
+}
+
+/*  Medium Devices (Tablets - 768px to 991px) */
+@media (max-width: 991px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        display: none;
+    }
+
+    .navbar li a {
+        padding: 10px 0;
+        font-size: 1.1rem;
+    }
+
+    input {
+        width: 200px;
+    }
+
+    .Container-1 {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .Medicine-cart {
+        width: 260px;
+    }
+}
+
+/* Small Devices (Mobile Landscape - 576px to 767px) */
+@media (max-width: 767px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        display: none;
+    }
+
+    .navbar li a {
+        padding: 8px 0;
+    }
+
+    input {
+        width: 180px;
+    }
+
+    .Container-1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Medicine-cart {
+        width: 90%;
+    }
+
+    .btn-cont button {
+        padding: 8px;
+    }
+}
+
+/* Extra Small Devices (Mobile Portrait - less than 576px)*/
+@media (max-width: 575px) {
+    .navbar {
+        padding: 10px;
+    }
+
+    .navbar h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar li a {
+        font-size: 1rem;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .Container-1 {
+        padding: 20px 10px;
+    }
+
+    .Medicine-cart {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .btn-cont button {
+        font-size: 0.9rem;
+    }
+}
